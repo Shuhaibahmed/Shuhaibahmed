@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="79" viewBox="0 0 294 79" role="img" aria-label="Open LinkedIn">
+<title>Open LinkedIn</title>
+<style>
+        @font-face{font-family:JetBrainsExtended;src:url(data:font/woff2;base64,d09GMgABAAAAAAJAAA8AAAAABPwAAAHrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGx4cKAZgP1NUQVReAAQRCAoAKgsEAAE2AiQDBAQgBYQ+ByAMBxscBMiuBuyGeENUhAkVItPZZiXU2p7qTB/+NEKl81C/3+vZfTcEoKPKrL6K7VSYRvio6KKrriQYjxJQVRP/75r+lEkBgGwVKOCNXXYE6cv9Gxg7KabUGAOuWTce7//GfvL5RX2d/4Vlk7dAR/D8IkMcyHADX/Z8ID8GksFHnhbHXYIJhiUjM9Ib1g5e5ZRLcixtR4Fmo4rIvgOHRwgp8B8INJvX5hnuZkbRhgRstkrWYksduVkEHLXnY908u0DSJNgjBfDgf6H68y9cP1YnkatvJ+fzBSb5hdAo0cuLWZ6NsyoSnDs1SYcwryCgEjI6AQIVMkpskXeQ+ntiHcQjQIj/dIAACajAcYFcKxsn/0hu+9pYVR/h5fNrF+Dli6efvBfI89UH1EsQSPqsDfimCJwmsuYdQTjC5wSfAAAp0WJTJUoT7vhRKIz6R6ndY1TZ5hcVq2RUZ9gB1ltWV4JW/aho9xh1aNX8pzpFcAZjoWxbiDJpBC8kGoUK7UjQGkdpbI4jxsaM3EgULhPFPZNwDg1jq5obm5uZ3V3VdVV7WJSlnbUlvd2GE+sbzN0PrhhXzU1znqpHKkn181e64BidRICqVlxIxXCOqi4VQneOhYkJhQapXB/GBIxlQhg70Q09XmH2P3MgVG+Er5cA) format("woff2")}
+        @font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAP8ABAAAAAACBgAAAOgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhxaBmA/U1RBVF4AXBEICoQgg0ALGAABNgIkAywEIAWEPgcgDAcbiAZRlDDKfLKvDrIxRPqsD3G2xKSJdu0QQ31xffWiifwxVl31Pwye7/P6zr0vnerO+5BnlpAzFlfgiqg9hLWYi7W2uKZ3sbt71VKxypCKh44nppOeaHL3iy3TwsC9/IcFyP/CstQSrB84p25vP1ClHehtfMymbOyyA6VJ0q1Sf8K3YQ26mxyoq6URIAoAEIQIggBHg8zvkQVnpUmzNp3ZxgEIAEzgqrBYfT9pB0weyyEgnf3WeXYhgMCGdBk9btBotg/XOhkYxrgoQhnC0e6ynhldqd0BWo+XvkjSAFCI4AsKH6hVA1ylpW79/X8P5q9UzrOy7+VD0BJ9AvJsIAhhFEiyBhRZnTZs+GQBRtyA0RKLUOLSJgZBJQ4ABDCAiiPrQS8C2pwqfQG5DkABc7Ba8HbrtADEEEZxackH0dDSfYAQtWsEZ522z2577ErwLydIgFgALAApAA/YDC6CNEASAEAQFA0gEoWcP8pNjckI9LzolCgrNuRJNJ5jsSHrRDNg5bvIgod21X0qbFexjidepfn3uq76EFnwwFt5D+bfnyGmIuq5D1HtErvqZq69d68XNkTbbYAxR+uuuWq72e49drt6NTu2bPeoembBnYVuHbXy0SmudAddYv7FEf6tYou/NDktk55Y7vHBRvzBncJDcVAnagu7DefnK7P3Z54YcXpuDLvofpXRbrirR8hVarPVdGfKhEqRhv2lsoKxhq2SL0nN4bypnJCLr2nTy5aDbTeZHGJa6GaT3aA32834Dbr4bx3xnXvnfPo9sa2572/Y2Y0LuSPul7PeJZnGGc3sd9ijZSQ1zNS1/9VqmKymAlRant8RT4iQyRECPuwFqyVsAi5eLJ8YAugCtJKJmG0E0GpOkxOFw/rF1vkWNuYT4OmdAzvB7E9uff5VM6ik3c0b4KIACPxpg3afQP3PbcMKfsRqdzISbIAjdnGw+O4c4D0CWDYIc5KLgD+fQQHLSgZxIsBFPyuCkOWXoMRwg2Co44rgUBlKCJHBh3epQGEQiCKF4BDDDUIsUXj/VBy7gK+no6zLbaysraEqCdGAqRvzQIxZDJU1dI349XT18EUgMBNtZUMJiKGRhp4uEgkBCTHxdj2JsyLJNxhpeb8stJdXNxq/sNSqp29h+EXxU9WiyEIS64BIE08eFDLU04Sobh1kNjFW1zNcpGYdaRnrN3I1hIQwjckbmagQqOrpEF7QqvC7PrY1fOGCSABC7NkE76wBAAAA) format("woff2")}
+        text{font-family:JetBrains,JetBrainsExtended,ui-monospace,monospace}
+  .reveal{animation:reveal 12s var(--delay) infinite backwards}
+  .drop{animation:drop 12s var(--delay) infinite;transform-box:fill-box;transform-origin:center}
+  .flip{animation:flip 12s var(--delay) infinite;transform-box:fill-box;transform-origin:center}
+  .noise{opacity:0;animation:noise 12s var(--delay) infinite backwards}
+  .scan{opacity:0;animation:scan 12s infinite backwards}
+  .trace{animation:trace 12s infinite backwards}
+  @keyframes reveal{0%{opacity:0} 4%,84%{opacity:1} 92%,100%{opacity:0}}
+  @keyframes drop{0%{opacity:0;transform:translateY(-19px)} 5%,84%{opacity:1;transform:translateY(0)} 92%,100%{opacity:0;transform:translateY(3px)}}
+  @keyframes flip{0%{opacity:0;transform:scaleX(.05)} 6%,84%{opacity:1;transform:scaleX(1)} 92%,100%{opacity:0;transform:scaleX(.08)}}
+  @keyframes noise{0%{opacity:0} 4%{opacity:.85} 11%{opacity:.42} 20%,100%{opacity:0}}
+  @keyframes scan{0%,19%{opacity:0;transform:translateX(0)} 24%{opacity:.28} 37%{opacity:.28} 43%,100%{opacity:0;transform:translateX(830px)}}
+  @keyframes trace{0%{stroke-dashoffset:1;opacity:0} 4%{opacity:1} 25%,84%{stroke-dashoffset:0;opacity:1} 92%,100%{stroke-dashoffset:0;opacity:0}}
+  @media(prefers-reduced-motion:reduce){.reveal,.flip,.drop,.noise,.scan,.trace{animation:none}.trace{stroke-dashoffset:0}}
+</style>
+<rect x="0.5" y="0.5" width="293" height="78" rx="18" fill="#FBF3EC" stroke="#EAD3CC"/>
+<g class="flip" style="--delay:180ms"><g transform="translate(26 23) scale(1.3333333333333333)"><path d="M4 2.75h16A1.25 1.25 0 0 1 21.25 4v16A1.25 1.25 0 0 1 20 21.25H4A1.25 1.25 0 0 1 2.75 20V4A1.25 1.25 0 0 1 4 2.75ZM7.5 10.5V17m0-10.5v.25m4.5 3.75V17m0-3.5c0-4 5-4 5 0V17" fill="none" stroke="#BA111B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><text x="73" y="48" fill="#1E0B0C" font-size="23.00" font-weight="700">LinkedIn</text><text x="268" y="48" fill="#7A5E5A" font-size="19.00" text-anchor="end">↗</text></g>
+</svg>

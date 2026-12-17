@@ -1,0 +1,50 @@
+{
+  "username": "Shuhaibahmed",
+  "name": "Shuhaib Ahamed",
+  "shortName": "SHUHAIB",
+  "role": "Software Engineering Undergraduate",
+  "focus": "Full-stack development & Python automation",
+  "location": "Colombo, Sri Lanka",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": null,
+    "circularBackground": false,
+    "removeLightBackground": true
+  },
+  "about": [
+    { "message": "Build Python automation and backend integrations at NexoraAI", "date": "now" },
+    { "message": "Develop full-stack apps and sharpen my REST API skills", "date": "ongoing" },
+    { "message": "Build e-commerce and Selenium data extraction tools", "date": "projects" },
+    { "message": "Start BEng (Hons) Software Engineering at IIT", "date": "2023" }
+  ],
+  "education": "Informatics Institute of Technology · University of Westminster · 2023–2027",
+  "stack": [
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "CSS3", "icon": "siCss" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "SQL", "icon": "database" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "Selenium", "icon": "siSelenium" },
+    { "name": "Postman", "icon": "siPostman" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "REST APIs", "icon": "api" }
+  ],
+  "projects": [
+    { "name": "Service Request Board", "url": "https://github.com/Shuhaibahmed/service-request-board", "description": "A full-stack mini board for managing service requests.", "language": "JavaScript", "tags": ["Next.js", "Express", "MongoDB"] },
+    { "name": "Progression Outcome Predictor", "url": "https://github.com/Shuhaibahmed/-Progression-Outcome-Predictor-", "description": "A Python tool that predicts student progression outcomes.", "language": "Python", "tags": ["Python", "Coursework"] },
+    { "name": "Plane Management System", "url": "https://github.com/Shuhaibahmed/-Plane-Management-system", "description": "A Java app for reserving, checking and cancelling plane seats.", "language": "Java", "tags": ["Java", "Seat booking"] },
+    { "name": "Zero Hunger", "url": "https://github.com/Shuhaibahmed/-Zero-Hunger-", "description": "A team-built website about the Zero Hunger goal.", "language": "HTML", "tags": ["HTML", "Team project"] }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "siGithub", "url": "https://github.com/Shuhaibahmed" },
+    { "name": "LinkedIn", "icon": "siLinkedin", "url": "https://www.linkedin.com/in/shuhaib-ahamed" },
+    { "name": "Portfolio", "icon": "globe", "url": "https://shuhaibahamed.netlify.app/" },
+    { "name": "Email", "icon": "mail", "url": "mailto:shuhaibahamed06@gmail.com" }
+  ]
+}
